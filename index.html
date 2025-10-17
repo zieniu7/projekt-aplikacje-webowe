@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steel Dart Radom</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .carousel-item {
+            position: relative;
+            width: 100%;
+            padding-top: 56.25%;
+        }
+
+        .carousel-item img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Steel Dart Radom</a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#onas">O nas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#ostatni-turniej">Ostatni turniej</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#turniej">Zapisy</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#ranking">Ranking</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kontakt">Kontakt</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-primary text-white text-center p-5">
+        <h1>Witamy w Steel Dart Radom!</h1>
+        <p>Dołącz do naszej społeczności graczy darta.</p>
+    </header>
+
+    <section id="onas" class="container py-5">
+        <h2>O nas</h2>
+        <p>Jesteśmy grupą pasjonatów darta z Radomia. Organizujemy turnieje, spotkania i treningi dla osób na każdym
+            poziomie zaawansowania. Naszym celem jest promowanie tej dyscypliny sportu oraz integracja lokalnej
+            społeczności.</p>
+    </section>
+
+    <section id="ostatni-turniej" class="bg-light py-5">
+        <div class="container">
+            <h2>Ostatni turniej</h2>
+            <p><strong>Data:</strong> 6 października 2025</p>
+            <p><strong>Miejsce:</strong> Klub Bilardowy Break 147 Radom</p>
+            <p><strong>Zwycięzca:</strong> Tomasz Janik</p>
+            <p>Turniej był bardzo emocjonujący, wzięło w nim udział 22 zawodników z Radomia i okolic. Gratulujemy
+                wygranemu!</p>
+            <a href="https://n01darts.com/n01/league/season.php?id=t_kQqW_3531" class="btn btn-primary">Pełne wyniki</a>
+        </div>
+    </section>
+
+    <section id="turniej" class="container py-5">
+        <h2>Zapisz się do turnieju</h2>
+        <form>
+            <div class="mb-3">
+                <label for="name" class="form-label">Imię i nazwisko</label>
+                <input type="text" class="form-control" id="name" required>
+            </div>
+            <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" required>
+            </div>
+            <div class="mb-3">
+                <label for="level" class="form-label">Poziom zaawansowania</label>
+                <select class="form-select" id="level">
+                    <option>Początkujący</option>
+                    <option>Średniozaawansowany</option>
+                    <option>Zaawansowany</option>
+                </select>
+            </div>
+            <button type="submit" class="btn btn-primary">Zapisz się</button>
+        </form>
+    </section>
+
+    <section id="ranking" class="bg-light py-5">
+        <div class="container">
+            <h2>Ranking</h2>
+            <p>Aktualny ranking ligi w Radomiu znajduje się <a
+                    href="https://n01darts.com/n01/league/l_stats.html?id=lg_LWW1_5182" target="_blank">tutaj</a>.</p>
+        </div>
+    </section>
+
+    <section class="galeria container py-5">
+        <h2>Galeria</h2>
+        <div id="galeriaCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="images/zdjecie1.jpg" class="d-block w-100" alt="Zdjęcie 1">
+                </div>
+                <div class="carousel-item">
+                    <img src="images/zdjecie2.jpg" class="d-block w-100" alt="Zdjęcie 2">
+                </div>
+                <div class="carousel-item">
+                    <img src="images/zdjecie3.jpg" class="d-block w-100" alt="Zdjęcie 3">
+                </div>
+                <div class="carousel-item">
+                    <img src="images/zdjecie4.jpg" class="d-block w-100" alt="Zdjęcie 4">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#galeriaCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Poprzednie</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#galeriaCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Następne</span>
+            </button>
+        </div>
+    </section>
+
+    <section id="kontakt" class="bg-light py-5">
+        <div class="container">
+            <h2>Kontakt</h2>
+            <form>
+                <div class="mb-3">
+                    <label for="contactName" class="form-label">Imię i nazwisko</label>
+                    <input type="text" class="form-control" id="contactName" required>
+                </div>
+                <div class="mb-3">
+                    <label for="contactEmail" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="contactEmail" required>
+                </div>
+                <div class="mb-3">
+                    <label for="message" class="form-label">Wiadomość</label>
+                    <textarea class="form-control" id="message" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-success">Wyślij</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="text-center p-3 bg-dark text-white">
+        <p>&copy; 2025 Steel Dart Radom. Wszelkie prawa zastrzeżone.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
